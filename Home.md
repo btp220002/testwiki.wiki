@@ -5,9 +5,10 @@ This wiki is used as a basic testing playground for my EPICS project's documenta
 | ---------- | ---------- |
 
 # Project Status
-As of Spring 2025, the project is still in its prototyping phase. A few of our parts and their diagrams are displayed below:
+As of Spring 2025, the 3D Filament Press and Recycler project is still in its prototyping phase. 
 
-| Angled Part | Heat Gun | 
+Currently, we are experimenting with a toaster oven as our heating element, since our heat gun plans fell through due to multiple issues during its use. The heat gun unevenly heats the thermoplastic (usually only heating the top layer), and potential human error in testing can occur from one of us having to hold the gun in place for a prolonged time.
 
-# Updates
+We are using a wooden plank as our "press" in our experiments currently. To see more information, check out the [Experiment Log](Experiment Log)!
+
 
