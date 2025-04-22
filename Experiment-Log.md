@@ -3,6 +3,7 @@ test
 # February 20th, 2025
 - First tests with toaster oven to see interaction of thermoplastics with heat
 - Temperature at 400 F, on bake option
+- Mainly a preliminary test, not aiming to see any specific results besides an estimated time for thermoplastic to melt, and what consistency we want the thermoplastic to be at
 
 | Testing Results |
 | - |
