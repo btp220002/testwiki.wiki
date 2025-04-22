@@ -1,7 +1,7 @@
-# Toaster Oven Testing (February 20th, 2025)
-- First tests with heating element, using a toaster oven to see how the thermoplastic melts
-- Temperature at 400 F, on bake option
-- Mainly a preliminary test, not aiming to see any specific results besides an estimated time for thermoplastic to melt, and what consistency we want the thermoplastic to be at
+# (02/20/2025) Thermoplastic Heating Test
+* First tests with heating element, using a toaster oven to see how the thermoplastic melts
+* Temperature at 400 F, on bake option
+* Mainly a preliminary test, not aiming to see any specific results besides an estimated time for thermoplastic to melt, and what consistency we want the thermoplastic to be at
 
 | Testing Results |
 | - |
