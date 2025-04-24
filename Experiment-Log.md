@@ -10,5 +10,5 @@
 | ![image](https://github.com/user-attachments/assets/04bd0cba-f102-45bd-8384-7982831d0b22) |
 
 # (03/27/2025) First Heat Gun Test
-* The aim of this experiment was to determine which heating element we would use. Due to other circumstances however, we were mainly stuck with the heat gun as our only option for a decent period of time in our semester.
-* 
+* The aim of this experiment was to determine which heating element we would use. Due to supply-related circumstances however, we were stuck with the heat gun as our only option for a large period in our semester.
+* In this case, we used a 3D print with some infill
