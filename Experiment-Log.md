@@ -16,7 +16,9 @@
 
 <img src="https://github.com/user-attachments/assets/57108da7-6734-43c1-a802-24383f7a9d0b" width=50% height=50%>
 
+
 * As well, our trial data is shown below.
+
 
 | Trial No. | Degrees (F) | Seconds Passed | Description of Item |
 | --------- | ----------- | -------------- | ------------------- |
