@@ -6,7 +6,7 @@
 | Testing Results |
 | - |
 | ![image](https://github.com/user-attachments/assets/a46ff03a-f8cb-4305-8463-20770f4bc902) |
-| ![image](https://github.com/user-attachments/assets/21792e56-0f15-4d0e-a953-f24a90f6d768) | 
+| <img src = "https://github.com/user-attachments/assets/21792e56-0f15-4d0e-a953-f24a90f6d768" width=50% height=50%> | 
 | <img src="https://github.com/user-attachments/assets/04bd0cba-f102-45bd-8384-7982831d0b22" width=50% height=50%> |
 
 # (03/27/2025) First Heat Gun Test
