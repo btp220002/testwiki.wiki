@@ -14,7 +14,7 @@
 
 # (03/27/2025) First Heat Gun Test
 * The aim of this experiment was to determine which heating element we would use. Due to supply-related circumstances however, we were stuck with the heat gun as our only option for a large period in our semester.
-* In this case, we used a 3D print with some slight infill for our first test. For each trial, we heated up the block in a small apparatus that let the hot air escape through the bottom vents of the metal piece we used. Each trial lasted 30 seconds, in which we checked the temperature via an IR thermometer gun alongside prodding it and making notes on its visual state.
+* In this case, we used a 3D print with some slight infill for our first test. For each trial, we heated up the block in a small apparatus by shooting through the top hole that let the hot air escape through the bottom vents of the metal piece we used. Each trial lasted 30 seconds, in which we checked the temperature via an IR thermometer gun alongside prodding it and making notes on its visual state.
 * Our apparatus for the experiment is shown below, alongside our plastic block:
 
 | <img src="https://github.com/user-attachments/assets/57108da7-6734-43c1-a802-24383f7a9d0b"> | <img src="https://github.com/user-attachments/assets/77c99200-4bf5-4cf0-8e42-89dc0704cdf3"> | <img src="https://github.com/user-attachments/assets/d3e3737c-9ed3-479b-8485-08f9286fb950"> |
