@@ -15,10 +15,12 @@
 * Our apparatus for the experiment is shown below, alongside our plastic block:
 
 <img src="https://github.com/user-attachments/assets/57108da7-6734-43c1-a802-24383f7a9d0b" width=50% height=50%>
-
+<br />
+<br />
 
 * As well, our trial data is shown below.
-
+<br />
+<br />
 
 | Trial No. | Degrees (F) | Seconds Passed | Description of Item |
 | --------- | ----------- | -------------- | ------------------- |
