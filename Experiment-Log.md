@@ -15,5 +15,5 @@
 * Our apparatus for the experiment is shown below:
 
 ![image](https://github.com/user-attachments/assets/6bf9be44-7282-40fe-a50a-529bd6495418)
-<img src="https://github.com/user-attachments/assets/6bf9be44-7282-40fe-a50a-529bd6495418" width="480" height="520">
+<img src="https://github.com/user-attachments/assets/6bf9be44-7282-40fe-a50a-529bd6495418" width=50% height=50%>
 
