@@ -17,7 +17,7 @@
 * In this case, we used a 3D print with some slight infill for our first test. For each trial, we heated up the block in a small apparatus that let the hot air escape through the bottom vents of the metal piece we used. Each trial lasted 30 seconds, in which we checked the temperature via an IR thermometer gun alongside prodding it and making notes on its visual state.
 * Our apparatus for the experiment is shown below, alongside our plastic block:
 
-<img src="https://github.com/user-attachments/assets/57108da7-6734-43c1-a802-24383f7a9d0b" width=50% height=50%>
+&nbsp;&nbsp;&nbsp;&nbsp <img src="https://github.com/user-attachments/assets/57108da7-6734-43c1-a802-24383f7a9d0b" width=50% height=50%>
 <br />
 <br />
 
