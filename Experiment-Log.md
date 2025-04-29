@@ -13,5 +13,7 @@
 * The aim of this experiment was to determine which heating element we would use. Due to supply-related circumstances however, we were stuck with the heat gun as our only option for a large period in our semester.
 * In this case, we used a 3D print with some infill, making the process rather slow due to the heat gun only being able to heat from the top layer.
 * Our apparatus for the experiment is shown below:
+
 ![image](https://github.com/user-attachments/assets/6bf9be44-7282-40fe-a50a-529bd6495418)
+<img src="https://github.com/user-attachments/assets/6bf9be44-7282-40fe-a50a-529bd6495418" width="480" height="520">
 
