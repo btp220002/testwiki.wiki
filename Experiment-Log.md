@@ -14,5 +14,6 @@
 * In this case, we used a 3D print with some infill, making the process rather slow due to the heat gun only being able to heat from the top layer.
 * Our apparatus for the experiment is shown below:
 
-<img src="https://github.com/user-attachments/assets/6bf9be44-7282-40fe-a50a-529bd6495418" width=50% height=50%>
+| Trial No. | Degrees (F) | Seconds Passed | Description of Item |
+| --------- | ----------- | -------------- | ------------------- |
 
