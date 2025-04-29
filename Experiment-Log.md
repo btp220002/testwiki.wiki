@@ -11,9 +11,25 @@
 
 # (03/27/2025) First Heat Gun Test
 * The aim of this experiment was to determine which heating element we would use. Due to supply-related circumstances however, we were stuck with the heat gun as our only option for a large period in our semester.
-* In this case, we used a 3D print with some infill, making the process rather slow due to the heat gun only being able to heat from the top layer.
-* Our apparatus for the experiment is shown below:
+* In this case, we used a 3D print with some slight infill for our first test. For each trial, we heated up the block in a small apparatus that let the hot air escape through the bottom vents of the metal piece we used. Each trial lasted 30 seconds, in which we checked the temperature via an IR thermometer gun alongside prodding it and making notes on its visual state.
+* Our apparatus for the experiment is shown below, alongside our plastic block:
+
+<img src="https://github.com/user-attachments/assets/57108da7-6734-43c1-a802-24383f7a9d0b" width=50% height=50%>
+
+* As well, our trial data is shown below.
 
 | Trial No. | Degrees (F) | Seconds Passed | Description of Item |
 | --------- | ----------- | -------------- | ------------------- |
+| 1 | 73.7 | 0 | Rectangular block |
+| 2 | 174.2 | 30 | Corner of block where heat was applied has become slightly glossy |
+| 3 | 265.8 | 60 | Heated corner of block is now begun to melt |
+| 4 | 307 | 90 | Half of the block has become glossy from the heat |
+| 5 | 290.3 | 120 | The entirety of the item has become malleable when poked |
+| 6 | 330.8 | 150 | The entirety of the block has begun to melt |
+| 7 | 334.1 | 180 | Block has shrunk vertically by 50% |
+| 8 | 339.6 | 210 | Block is becoming gooey and sticking to metal surface |
+| 9 | 345 | 240 | Entire chamber has heat dissipating across it, and block is still melting |
+| 10 | 352.2 | 270 | Entirety of the block is visibly affected by heat |
+| 11 | 357.4 | 300 | Entirety of block has shrunk |
+| 12 | 418.1 | 330 | Block has become a ball of molten plastic, with a toothpaste-like consistency |
 
