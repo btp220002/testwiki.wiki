@@ -69,9 +69,14 @@
 
 # (04/10/2025) Rudimentary Press Test
 * This experiment was our first implementation of properly doing a press, using a 2x4 from the scrapyard. 
-* Our filament used for this experiment was small, extruded pieces of 3D extruded filament. They can be seen below, alongside some pictures of our press setup, and the final thermoplastic sheet that served as our conclusion for this experiment:
+* Our filament used for this experiment was small, extruded pieces of 3D filament. They can be seen below, alongside some pictures of our press setup, and the final thermoplastic sheet that served as our conclusion for this experiment:
 
-| 
+| ![image](https://github.com/user-attachments/assets/1efd3af0-1d45-4693-92f1-e94e1a40314a) | ![image](https://github.com/user-attachments/assets/e47c865e-443e-4d73-b037-497f95d2a6ce) | ![image](https://github.com/user-attachments/assets/2a94eb2d-8f33-4092-aef8-369ddedd68b6) | ![image](https://github.com/user-attachments/assets/6714fa96-3f92-402b-ab41-83477ec07033) |
+| --- | --- | --- | --- |
+
+
+
+
 
 
 <br />
