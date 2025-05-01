@@ -53,6 +53,17 @@
 | --- | --- | --- |
 
 <br />
+
+* Here is our trial data for this case:
+| Time (seconds) | Plastic Temp (C) | Maximum Air Temp Logged by Sensor (C) |
+| -------------- | ---------------- | ------------------------------------- |
+| 120 | 150 | 230 |
+| 240 | 110 | 278 |
+| 360 | 174 | 290 |
+| 480 | 180 | 274 |
+| 600 | 158 | 270 |
+
+<br />
 <br />
 
 # (04/10/2025) Rudimentary Press Test
