@@ -55,6 +55,7 @@
 <br />
 
 * Here is our trial data for this case:
+
 | Time (seconds) | Plastic Temp (C) | Maximum Air Temp Logged by Sensor (C) |
 | -------------- | ---------------- | ------------------------------------- |
 | 120 | 150 | 230 |
