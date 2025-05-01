@@ -57,8 +57,17 @@
 
 # (04/10/2025) Rudimentary Press Test
 
+<br />
+<br />
+
 # (04/15/2025) Blended Plastics 
 
+<br />
+<br />
+
 # (04/17/2025) Blended Plastics with Toaster Oven
+
+<br />
+<br />
 
 # (04/24/2025) Plastic Block Cut
