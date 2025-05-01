@@ -80,7 +80,8 @@
 <br />
 
 # (04/15/2025) Rudimentary Press Test with Foil
-
+* This was our final heat gun test, as this experiment showcased the flaws of the heat gun and showcased that it was not effective enough for our purposes.
+* Within this experiment, we blended up filament using a blender, then put it inside of our kiln apparatus. We wrapped aluminum foil around the bottom of our 2x4, alongside the bottom of our kiln to make sure the melted thermoplastic didn't melt and stick to our press or the floor.
 <br />
 <br />
 
