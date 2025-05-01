@@ -41,3 +41,11 @@
 | 11 | 357.4 | 300 | Entirety of block has shrunk |
 | 12 | 418.1 | 330 | Block has become a ball of molten plastic, with a toothpaste-like consistency |
 
+# (04/03/2025) Second Heat Gun Test
+* During our experiments, we noticed that the concrete underneath our apparatus became noticeably hot after testing, which raised concerns about potential safety. As a result, we decided to test the heat gun again with an extra metal piece for elevation.
+* As well, we borrowed a thermocouple for this experiment in order to lessen any potential heat loss from stopping in between trials to record the temperature.
+* The apparatus, and before/after pictures of the plastic piece we used (which was a relatively small and flat sheet) is shown below:
+| ![image](https://github.com/user-attachments/assets/09004ea9-7666-42c5-956d-d4b58164cf84) | ![image](https://github.com/user-attachments/assets/f13e5057-a918-4b9c-98c8-1c847be573b3) | ![image](https://github.com/user-attachments/assets/9ad9ba67-cbe2-415b-8b01-87f9d6f8ccc3) |
+| --- | --- | --- |
+
+
