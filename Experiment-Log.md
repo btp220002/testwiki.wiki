@@ -71,8 +71,8 @@
 * This experiment was our first implementation of properly doing a press, using a 2x4 from the scrapyard. 
 * Our filament used for this experiment was small, extruded pieces of 3D filament. They can be seen below, alongside some pictures of our press setup, and the final thermoplastic sheet that served as our conclusion for this experiment:
 
-| ![image](https://github.com/user-attachments/assets/1efd3af0-1d45-4693-92f1-e94e1a40314a) | ![image](https://github.com/user-attachments/assets/e47c865e-443e-4d73-b037-497f95d2a6ce) | ![image](https://github.com/user-attachments/assets/5532adba-84c4-4e71-a148-31ad0da4354f) |
-| --- | --- | --- |
+| ![image](https://github.com/user-attachments/assets/1efd3af0-1d45-4693-92f1-e94e1a40314a) | ![image](https://github.com/user-attachments/assets/e47c865e-443e-4d73-b037-497f95d2a6ce) | ![image](https://github.com/user-attachments/assets/5e20bbcc-456d-47b8-aa8e-6b17c215a564) | ![image](https://github.com/user-attachments/assets/5532adba-84c4-4e71-a148-31ad0da4354f) |
+| --- | --- | --- | --- |
 
 
 
