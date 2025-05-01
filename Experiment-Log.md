@@ -51,3 +51,14 @@
 
 | ![image](https://github.com/user-attachments/assets/09004ea9-7666-42c5-956d-d4b58164cf84) | ![image](https://github.com/user-attachments/assets/f13e5057-a918-4b9c-98c8-1c847be573b3) | ![image](https://github.com/user-attachments/assets/9ad9ba67-cbe2-415b-8b01-87f9d6f8ccc3) |
 | --- | --- | --- |
+
+<br />
+<br />
+
+# (04/10/2025) Rudimentary Press Test
+
+# (04/15/2025) Blended Plastics 
+
+# (04/17/2025) Blended Plastics with Toaster Oven
+
+# (04/24/2025) Plastic Block Cut
