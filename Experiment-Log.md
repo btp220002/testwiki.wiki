@@ -74,10 +74,7 @@
 | ![image](https://github.com/user-attachments/assets/1efd3af0-1d45-4693-92f1-e94e1a40314a) | ![image](https://github.com/user-attachments/assets/e47c865e-443e-4d73-b037-497f95d2a6ce) | ![image](https://github.com/user-attachments/assets/5e20bbcc-456d-47b8-aa8e-6b17c215a564) | ![image](https://github.com/user-attachments/assets/5532adba-84c4-4e71-a148-31ad0da4354f) |
 | --- | --- | --- | --- |
 
-
-
-
-
+* Notably, an issue arose from the plastic sticking to the bottom of our wooden 2x4, making us need to scrape off the sheet via a chisel. As a result, our next experiment was very similar, except covering the bottom of the 2x4 "press" with aluminum foil.
 
 <br />
 <br />
