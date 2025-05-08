@@ -113,7 +113,7 @@
 
 <br />
 
-* Later on, we suspected that the heating issues arose due to human error. We noticed in our next experiment that massive heat drops occured after we opened the oven door. So, the non-even heating and hollowness of those blocks may have risen due to that factor.
+* Later on, we suspected that the oven heating issues arose due to human error. We noticed in our next experiment that massive heat drops occured after we opened the oven door. So, the non-even heating and hollowness of those blocks may have risen due to that factor.
 <br />
 <br />
 
