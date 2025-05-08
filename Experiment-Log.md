@@ -94,14 +94,25 @@
 <br />
 
 # (04/17/2025) Blended Plastics with Toaster Oven
-* Serving as our first toaster oven experiment after the very first one of the semester, we did two different experiments. Our blue block was filled roughly three times through our experiment (i.e, filling up to 1/3rds then heating it, then filling up to 2/3rds then heating it, etc.). The image below showcases the final result:
+* Serving as our first toaster oven experiment after the very first one of the semester, we did two different experiments. Our blue block was filled roughly three times through our first experiment (i.e, filling up to 1/3rds then heating it, then filling up to 2/3rds then heating it, etc.). The image below showcases the final result:
 
 ![image](https://github.com/user-attachments/assets/76d211d4-0bc5-4bce-bab3-48374f2e3f40)
 
 * This experiment started at 3:27 PM and ended at 4:57 PM. The thermoplastics fully melted after 45 minutes, while it took them 30 minutes to fully cool down to a solid form.
 * Notably, this product rustles when shaken, meaning that it is hollow on the inside and not fully compressed.
 
+<br />
 
+* In that same timespan, we also melted down a full red block of filament. This entire block of filament was filled in all at once. 
+
+| ![image](https://github.com/user-attachments/assets/f95e6f4e-52ec-4fc8-ba1f-9aeee1794a70) | ![image](https://github.com/user-attachments/assets/ed18b279-0123-40fc-b7db-9b8c5f74bdde) |
+
+* This experiment started at 4:27 PM and ended at 5:40 PM, having a similar heating length to the first experiment.
+* Notably, in this block, it also shares the rustling hollow aspect, alongside not being fully heated evenly. The bottom side of the block is clearly not fully melted, as it has its bottom side still exposed.
+
+<br />
+
+* Later on, we suspected that the heating issues arose due to human error. We noticed in our next experiment that massive heat drops occured after we opened the oven door. So, the non-even heating and hollowness of those blocks may have risen due to that factor.
 <br />
 <br />
 
