@@ -128,6 +128,7 @@
 * Similarly to the last experiment, we split it into two different blocks: the red one being all in one attempt while the blue block was filled in 1/2th at a time.
 
 | ![image](https://github.com/user-attachments/assets/e46d888c-ed53-4235-b865-bc6352152527) | ![image](https://github.com/user-attachments/assets/708c2153-d7b9-4790-9283-85f617f86411) |
+
 | - | - |
 
 * The blue one was still slightly hollow, with a hole on one of their sides, but the red one was relatively solid.
