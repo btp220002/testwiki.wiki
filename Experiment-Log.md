@@ -83,7 +83,10 @@
 * This was our final heat gun test, as this experiment showcased the flaws of the heat gun and showcased that it was not effective enough for our purposes.
 * Within this experiment, we blended up filament using a blender, then put it inside of our kiln apparatus. We wrapped aluminum foil around the bottom of our 2x4 and the bottom of our kiln to ensure the melted thermoplastic didn't melt and stick to our press or the floor.
 * By the end of the experiment, we noticed that the final product was improperly heated (i.e, not being evenly heated overall). A picture of this occurrence is shown below as our below-and-after:
-| ![image](https://github.com/user-attachments/assets/fb603895-dcb3-48d4-b192-0f2ac1793ee7) | ![image](https://github.com/user-attachments/assets/ccef2635-f46e-498c-b627-47e83033f2ff) |
+
+| ![image](https://github.com/user-attachments/assets/fb603895-dcb3-48d4-b192-0f2ac1793ee7) | ![image](https://github.com/user-attachments/assets/4a275192-ec14-4b87-b924-bb0439042880) | ![image](https://github.com/user-attachments/assets/3274a142-05a6-4dd0-8c0c-ac0337054542) |
+| - | - | - |
+
 
 
 <br />
