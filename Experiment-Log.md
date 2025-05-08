@@ -85,7 +85,7 @@
 * Notably, in this experiment, we used much more filament overall than the previous experiment.
 * By the end of the experiment, we noticed that the final product was improperly heated (i.e, not being evenly heated overall). A picture of this occurrence is shown below as our below-and-after:
 
-| ![image](https://github.com/user-attachments/assets/fb603895-dcb3-48d4-b192-0f2ac1793ee7) | ![image](https://github.com/user-attachments/assets/4a275192-ec14-4b87-b924-bb0439042880) | ![image](https://github.com/user-attachments/assets/3274a142-05a6-4dd0-8c0c-ac0337054542) |
+| ![image](https://github.com/user-attachments/assets/fb603895-dcb3-48d4-b192-0f2ac1793ee7) | ![image](https://github.com/user-attachments/assets/729ed5f4-7970-43bf-9cf8-af8eb6ba3490) | ![image](https://github.com/user-attachments/assets/f658e02e-1fae-4686-9545-2a5a4162fba0) |
 | - | - | - |
 
 
