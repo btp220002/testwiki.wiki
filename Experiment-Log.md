@@ -118,3 +118,9 @@
 <br />
 
 # (04/24/2025) Plastic Block Cut
+* This serves as our final experiment of the Spring 2025 semester. In this one, we finally had access to our thermocouple, meaning that we could use Arduino code alongside it. So, we wanted to see the consistency of the thermoplastic block once it was cut in half.
+
+| ![image](https://github.com/user-attachments/assets/ca679b60-6947-428f-833c-2352fefafe12) | ![image](https://github.com/user-attachments/assets/ed844743-d94c-4915-904d-69ed33108d1a) |
+
+* As well, we could accurately determine the temperature of the 
+
