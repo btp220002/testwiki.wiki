@@ -123,5 +123,16 @@
 | ![image](https://github.com/user-attachments/assets/ca679b60-6947-428f-833c-2352fefafe12) | ![image](https://github.com/user-attachments/assets/ed844743-d94c-4915-904d-69ed33108d1a) |
 | - | - |
 
-* As well, we could accurately determine the temperature of the 
+* As well, we could accurately determine the temperature of the oven over time without opening the oven to check temperatures. (Note that we still had to open and close it to put in the kilns.) Unfortunately, the Arduino IDE reset and we couldn't get the output, but we still have documentation in regards to the heating. The heating inside of the oven followed a linear scale, eventually plateauing at the toaster oven's given temperature.
+
+* Similarly to the last experiment, we split it into two different blocks: the red one being all in one attempt while the blue block was filled in 1/2th at a time.
+
+| ![image](https://github.com/user-attachments/assets/e46d888c-ed53-4235-b865-bc6352152527) | 
+![image](https://github.com/user-attachments/assets/708c2153-d7b9-4790-9283-85f617f86411) |
+| - | - |
+
+* The blue one was still slightly hollow, with a hole on one of their sides, but the red one was relatively solid.
+
+
+
 
