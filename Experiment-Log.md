@@ -95,7 +95,9 @@
 
 # (04/17/2025) Blended Plastics with Toaster Oven
 * Serving as our first toaster oven experiment after the very first one of the semester, we did two different experiments. Our blue block was filled roughly three times through our experiment (i.e, filling up to 1/3rds then heating it, then filling up to 2/3rds then heating it, etc.). The image below showcases the final result:
+
 ![image](https://github.com/user-attachments/assets/76d211d4-0bc5-4bce-bab3-48374f2e3f40)
+
 * This experiment started at 3:27 PM and ended at 4:57 PM. The thermoplastics fully melted after 45 minutes, while it took them 30 minutes to fully cool down to a solid form.
 * Notably, this product rustles when shaken, meaning that it is hollow on the inside and not fully compressed.
 
