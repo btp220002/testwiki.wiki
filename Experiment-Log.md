@@ -106,6 +106,7 @@
 * In that same timespan, we also melted down a full red block of filament. This entire block of filament was filled in all at once. 
 
 | ![image](https://github.com/user-attachments/assets/f95e6f4e-52ec-4fc8-ba1f-9aeee1794a70) | ![image](https://github.com/user-attachments/assets/ed18b279-0123-40fc-b7db-9b8c5f74bdde) |
+| - | - |
 
 * This experiment started at 4:27 PM and ended at 5:40 PM, having a similar heating length to the first experiment.
 * Notably, in this block, it also shares the rustling hollow aspect, alongside not being fully heated evenly. The bottom side of the block is clearly not fully melted, as it has its bottom side still exposed.
