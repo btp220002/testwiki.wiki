@@ -88,13 +88,18 @@
 | ![image](https://github.com/user-attachments/assets/fb603895-dcb3-48d4-b192-0f2ac1793ee7) | ![image](https://github.com/user-attachments/assets/729ed5f4-7970-43bf-9cf8-af8eb6ba3490) | ![image](https://github.com/user-attachments/assets/f658e02e-1fae-4686-9545-2a5a4162fba0) |
 | - | - | - |
 
-
+* Notably, the thermoplastics stuck to the bottom of the block's aluminum foil still. While right now, it's not a big hassle, it is important to keep this in mind when in a prototype design phase.
 
 <br />
 <br />
 
 # (04/17/2025) Blended Plastics with Toaster Oven
-* Serving as our first toaster oven experiment after the very first one of the semester, we did two different experiments. Our blue block was filled roughly three times through our experiment (i.e, filling up to 1/3rds then heating it, then filling up to 2/4ds then heating it, etc.). The image below showcases the final result:
+* Serving as our first toaster oven experiment after the very first one of the semester, we did two different experiments. Our blue block was filled roughly three times through our experiment (i.e, filling up to 1/3rds then heating it, then filling up to 2/3rds then heating it, etc.). The image below showcases the final result:
+![image](https://github.com/user-attachments/assets/76d211d4-0bc5-4bce-bab3-48374f2e3f40)
+* This experiment started at 3:27 PM and ended at 4:57 PM. The thermoplastics fully melted after 45 minutes, while it took them 30 minutes to fully cool down to a solid form.
+* Notably, this product rustles when shaken, meaning that it is hollow on the inside and not fully compressed.
+
+
 <br />
 <br />
 
