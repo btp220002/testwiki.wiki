@@ -11,7 +11,8 @@ The items listed in this table are obtained from theLab.ms directly, sourced fro
 | 1 | Dremel | Used to sand off parts of rectangular aluminum part | Borrowed from Lab.ms |
 | 1 | Used Toaster Oven | Used as main heating method in final testing | Brought from home |
 | 1 | Used Blender | Used to chop up plastic filament into smaller parts for heating | Brought from home |
-
+<br/>
+<br/>
 The items listed in this table are bought using our current EPICS budget:
 
 | Item | Description | Price and Link |
