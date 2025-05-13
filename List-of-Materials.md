@@ -1,4 +1,4 @@
-The items listed in this table are obtained from theLab.ms directly, sourced from UTD's scrapyard, or brought from home:
+* The items listed in this table are obtained from theLab.ms directly, sourced from UTD's scrapyard, or brought from home:
 
 | Qt | Item            | Description | Origin |
 | -- | --------------- | ----------- | ------ |
@@ -13,7 +13,7 @@ The items listed in this table are obtained from theLab.ms directly, sourced fro
 | 1 | Used Blender | Used to chop up plastic filament into smaller parts for heating | Brought from home |
 <br/>
 <br/>
-The items listed in this table are bought using our current EPICS budget:
+* The items listed in this table are bought using our current EPICS budget:
 
 | Item | Description | Price and Link |
 | ---- | -------     | -------------- |
