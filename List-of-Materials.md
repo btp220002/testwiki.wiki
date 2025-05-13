@@ -18,5 +18,5 @@
 
 | Item | Description | Price and Link |
 | ---- | -------     | -------------- |
-| Heat Guns (2) | Intial heating method | 2 x $26 -> $52, |
+| Heat Guns (2) | Intial heating method, used to heat kilns directly  | 2 x $26 -> $52, |
 | I2C High Temperature Heat Sensor | Serves as a thermocouple, and can connect to Arduino to either execute code depending on heat temp., or to simply display head | $24.90, https://www.dfrobot.com/product-1753.html |
