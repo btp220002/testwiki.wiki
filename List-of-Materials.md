@@ -1,4 +1,4 @@
-The items listed in this table are obtained from theLab.ms directly, or sourced from UTD's scrapyard:
+The items listed in this table are obtained from theLab.ms directly, sourced from UTD's scrapyard, or brought from home:
 
 | Qt | Item            | Description | Origin |
 | -- | --------------- | ----------- | ------ |
@@ -8,9 +8,13 @@ The items listed in this table are obtained from theLab.ms directly, or sourced 
 | 2 | AC/DC Wall Adapters | Used for powering Arduino Uno | Given by Lab.ms |
 | 1 | USB Cable | Used to upload Arduino code to Arduino | Borrowed from Lab.ms |
 | 1 | Jumper Wires | Used to connect components of Arduinos or Breadboards together | Given by Lab.ms |
-| 1 | Dremel | 
+| 1 | Dremel | Used to sand off parts of rectangular aluminum part | Borrowed from Lab.ms |
+| 1 | Used Toaster Oven | Used as main heating method in final testing | Brought from home |
+| 1 | Used Blender | Used to chop up plastic filament into smaller parts for heating | Brought from home |
 
 The items listed in this table are bought using our current EPICS budget:
 
 | Item | Description | Price and Link |
 | ---- | -------     | -------------- |
+| Heat Guns (2) | Intial heating method | 2 x $26 -> $52, |
+| I2C High Temperature Heat Sensor | Serves as a thermocouple, and can connect to Arduino to either execute code depending on heat temp., or to simply display head | $24.90, https://www.dfrobot.com/product-1753.html |
