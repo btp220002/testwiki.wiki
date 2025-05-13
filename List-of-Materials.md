@@ -13,6 +13,7 @@
 | 1 | Used Blender | Used to chop up plastic filament into smaller parts for heating | Brought from home |
 <br/>
 <br/>
+
 * The items listed in this table are bought using our current EPICS budget:
 
 | Item | Description | Price and Link |
